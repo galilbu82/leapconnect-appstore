@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T12:01:37.307038+00:00",
+  "apps": [
+    {
+      "id": "ai.x.grok_1.2.64-release.00-11264200_1arch_3dpi_24lang_65394cc1a60ad3cfb53c54b3abee0082_apkmirror.com",
+      "packageName": "ai.x.grok",
+      "name": "Grok AI Assistant",
+      "category": "UTILITIES",
+      "summary": "xAI voice and text assistant",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 30,
+      "abi": "arm64-v8a",
+      "iconUrl": "",
+      "apkUrl": "https://github.com/galilbu82/leapconnect-appstore/releases/download/v1.0.0/ai.x.grok_1.2.64-release.00-11264200_1arch_3dpi_24lang_65394cc1a60ad3cfb53c54b3abee0082_apkmirror.com.apkm",
+      "sha256": "4da3e8fab6bc9ea07e5bd37d2fc580818e7d85094eadef495ce264c699217a7d",
+      "sizeBytes": 41206463
+    },
+    {
+      "id": "com.waze_5.30.0.0-1030761_1arch_2dpi_24lang_489d3d095c1459e68aa09731d058a357_apkmirror.com",
+      "packageName": "com.waze",
+      "name": "Waze Navigation",
+      "category": "NAVIGATION",
+      "summary": "Real-time traffic, navigation, and community road alerts",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 30,
+      "abi": "arm64-v8a",
+      "iconUrl": "",
+      "apkUrl": "https://github.com/galilbu82/leapconnect-appstore/releases/download/v1.0.0/com.waze_5.30.0.0-1030761_1arch_2dpi_24lang_489d3d095c1459e68aa09731d058a357_apkmirror.com.apkm",
+      "sha256": "7efc8e1eebffe670e55a25f30c8c59b73646492fc33360c16e3864651cf23cba",
+      "sizeBytes": 99957147
+    },
+    {
+      "id": "metrolist-foss",
+      "packageName": "com.metrolist.music",
+      "name": "Metrolist (YouTube Music)",
+      "category": "MEDIA",
+      "summary": "Open-source YouTube Music client \u2014 no Google Play Services required",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "minSdk": 30,
+      "abi": "arm64-v8a",
+      "iconUrl": "",
+      "apkUrl": "https://github.com/galilbu82/leapconnect-appstore/releases/download/v1.0.0/Metrolist-foss.apk",
+      "sha256": "a6441aa41b2be4b6b3aa55eb396533006c6d10a094abf971a0046ab1160d7a30",
+      "sizeBytes": 17420527
+    }
+  ]
+}
